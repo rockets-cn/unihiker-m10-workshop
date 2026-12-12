@@ -1,5 +1,14 @@
 const tasks=[
  [
+  "安装",
+  "安装 M10 技能",
+  "Install the M10 skill",
+  "请从 https://gitee.com/rocketscn/unihiker-m10-workshop 获取 m10-workshop.zip，或使用我提供的同名本地包。检查 SKILL.md 和脚本后，将 m10-workshop 安装到当前 WorkBuddy 并启用。已有同名技能时先询问再覆盖。若无法直接安装，请指导我手动导入。最后读取技能说明并报告结果，不操作硬件。",
+  "Get m10-workshop.zip from https://gitee.com/rocketscn/unihiker-m10-workshop or use my local copy. Inspect SKILL.md and the scripts, then install and enable m10-workshop in WorkBuddy. Ask before replacing an existing skill. If direct installation is unavailable, guide me through manual import. Verify by reading the skill instructions. Do not operate hardware.",
+  "新对话中检查能否读取 m10-workshop。",
+  "Check that a new chat can read m10-workshop."
+ ],
+ [
   "准备",
   "检查技能",
   "Check the skill",
