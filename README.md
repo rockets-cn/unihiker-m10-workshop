@@ -1,4 +1,12 @@
 # UNIHIKER M10 Workshop
+## Mac 插线断网 / Mac USB preflight
+
+先下载新版技能包，插线前查看 [Mac 网络指南](MAC.md)。仅检查可运行 `/bin/bash mac-m10.sh watch`。若之前遇到断网，经本人同意可在 Mac 终端运行 `/bin/bash mac-m10.sh prepare`，看到提示后再插板。
+
+> 我用 Mac 通过 USB 连接 M10。请使用 m10-workshop，在 Mac 本机先检查 Wi-Fi 和板子路由。插板前若有断网风险，先告诉我怎样在本地运行 mac-m10.sh prepare，等我确认再调整。已插板请先运行 check，分别验证 10.1.2.3 和 WorkBuddy。保留 USB 连接，不更改 IP 和 DNS。
+
+> Use m10-workshop on my Mac. Before USB, explain local mac-m10.sh prepare and ask before changing service order. If already connected, run check first. Test 10.1.2.3 and WorkBuddy separately. Keep USB active and leave IP and DNS unchanged.
+
 ## 国内入口 / China mirror
 
 [Gitee 仓库](https://gitee.com/rocketscn/unihiker-m10-workshop) · [下载技能包](m10-workshop.zip) · [下载离线工作坊](M10-Kit.zip) · [课件](M10.pptx)

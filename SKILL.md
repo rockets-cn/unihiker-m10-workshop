@@ -1,11 +1,19 @@
 ---
 name: m10-workshop
-description: Guide a UNIHIKER M10 hands-on workshop in Chinese or English. Use for 行空板 M10 USB connection checks, Python deployment, PinPong light and acceleration, buttons, display, local OpenCV greeting signs, and T1–T5 classroom troubleshooting.
+description: Guide a UNIHIKER M10 hands-on workshop in Chinese or English. Use for 行空板 M10 USB connection checks, Mac 插入行空板断网、Wi-Fi 路由冲突, Python deployment, PinPong light and acceleration, buttons, display, local OpenCV greeting signs, and T1–T5 classroom troubleshooting.
 ---
 
 # M10 Workshop · Rockets
 
 Respond in the participant's language. Use the actual M10, not K10. Work in the current task only. Start with a short goal, perform the requested operation when possible, then report the observed result, physical check and stop method. Never claim a board test based on local execution.
+
+## Mac USB preflight (before connecting, including M4)
+
+On macOS USB tasks, run this step on the Mac host before SSH or deployment. Do not run it on the board, Windows, or an unrelated remote shell. Read MAC.md. Resolve the absolute skill directory, then use /bin/bash with the quoted absolute path to mac-m10.sh. No Python needed.
+
+- Before USB insertion, check that the Mac is online. If previous connections broke internet, offer the local prepare mode BEFORE insertion so repair works even when chat goes offline. Explain the persistent service-order change and restore option. Only after explicit consent have the participant run prepare in an interactive Terminal, enter administrator credentials there and connect when prompted. Otherwise use watch (read only). Never collect the password.
+- Already plugged in: run check first. Report Wi-Fi/default interface, board route, SSH and HTTP ports, and WorkBuddy HTTPS separately. If the board port is reachable, continue authorized local work even if external checks fail. Do not call an HTTPS failure a broken board. If SSH is down but HTTP is up, open the board page or use a local terminal. If no port responds, wait for boot and recheck.
+- For confirmed priority conflict, offer fix with explicit consent. Do not run sudo silently. Never disable the USB adapter, hardcode a host address, replace DNS, flush routes or restart networking. Do not change VPN or managed settings. When ambiguous use MAC.md. Verify a real SSH session and a WorkBuddy message after changes. Restore only when requested, with the same services connected.
 
 ## Connect and run
 

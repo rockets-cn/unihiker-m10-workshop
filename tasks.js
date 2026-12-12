@@ -10,10 +10,10 @@ const tasks=[
  ],
  [
   "准备",
-  "检查技能",
-  "Check the skill",
-  "请确认能读取 m10-workshop 的说明并找到 USB 连接的 M10。只报告检查结果，不安装软件。",
-  "Check that you can read m10-workshop and reach my M10 over USB. Report the result without installing anything.",
+  "检查连接与 Mac 网络",
+  "Check USB and Mac networking",
+  "先识别电脑系统。若为 macOS，按以下要求操作。我用 Mac 通过 USB 连接 M10。请使用 m10-workshop，在 Mac 本机先检查 Wi-Fi 和板子路由。插板前若有断网风险，先告诉我怎样在本地运行 mac-m10.sh prepare，等我确认再调整。已插板请先运行 check，分别验证 10.1.2.3 和 WorkBuddy。保留 USB 连接，不更改 IP 和 DNS。 非 Mac 电脑按常规方式检查 M10。",
+  "Detect the host OS first. On macOS: Use m10-workshop on my Mac. Before USB, explain local mac-m10.sh prepare and ask before changing service order. If already connected, run check first. Test 10.1.2.3 and WorkBuddy separately. Keep USB active and leave IP and DNS unchanged. On other computers, use the standard M10 checks.",
   "能读到技能说明，也能找到板子。",
   "Confirm both the skill and the board are available."
  ],
